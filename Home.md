@@ -6,9 +6,9 @@ The function picks up user messages from the service bus queue **sbq-registered-
 
 The function saves the customers address details to the customer address db/table.
 
-&nbsp;  
-  
-![Add Customer Address Function](https://github.com/user-attachments/assets/3fb30256-bdbc-4992-90c2-daaf6fcb701e) 
+&nbsp;   
+
+![Add Customer Address Function](https://github.com/user-attachments/assets/4979579b-2118-43a2-b29f-d067371d6ea2) 
 
 The Add Customer Address function is based on .NET 8 and uses the MediatR design pattern.
 
