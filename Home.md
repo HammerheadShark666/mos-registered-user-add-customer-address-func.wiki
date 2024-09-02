@@ -2,7 +2,7 @@
 
 The **mos-registered-user-add-customer-address-func** is a service bus triggered Azure function.  
 
-The function picks up messages from the service bus (**sbns-microservices-order-system**) queue (**sbq-registered-user-customer-address**), that were put on by the register function and creates the customer address records.
+The function picks up messages from the service bus (**sbns-microservices-order-system**) queue **sbq-registered-user-customer-address**, that were put on by the register function and creates the customer address records.
 
 The function saves the customers address details to the customer address database/table.
 
